@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#18132d">
+  <title>Наши тропинки · Артём &amp; Соня — Наша история</title>
+  <link rel="icon" href="assets/sprites/heart.png">
+  <style>
+    * {box-sizing:border-box}
+    body {margin:0;height:100dvh;background:#140f25;display:grid;place-items:center;overflow:hidden}
+    canvas {display:block;width:min(100vw,177.7777778dvh);height:auto;aspect-ratio:16/9;image-rendering:pixelated;outline:none;touch-action:none;user-select:none}
+    #status {position:absolute;font:20px monospace;color:#ffe9b5}
+  </style>
+</head>
+<body>
+  <canvas id="screen" width="1280" height="720" tabindex="0" aria-label="Наши тропинки. Стрелки или WASD — ходить, E — действие, пробел — прыжок, Enter — подтвердить, Escape — пауза."></canvas>
+  <div id="status">Загружаем воспоминания…</div>
+  <!-- Обычные скрипты работают и по file:// без сервера. -->
+  <script src="src/systems/Graphics.js"></script>
+  <script src="src/systems/Input.js"></script>
+  <script src="src/systems/Save.js"></script>
+  <script src="src/systems/Audio.js"></script>
+  <script src="src/systems/Lighting.js"></script>
+  <script src="src/systems/Particles.js"></script>
+  <script src="src/systems/Glyphs.js"></script>
+  <script src="src/systems/UI.js"></script>
+  <script src="src/systems/Dialogue.js"></script>
+  <script src="src/tiles/Objects.js"></script>
+  <script src="src/tiles/TileSet.js"></script>
+  <script src="src/tiles/TileMap.js"></script>
+  <script src="src/entities/Player.js"></script>
+  <script src="src/entities/NPC.js"></script>
+  <script src="src/entities/Collectible.js"></script>
+  <script src="src/scenes/MenuScene.js"></script>
+  <script src="src/scenes/WorldScene.js"></script>
+  <script src="src/scenes/MemoryScene.js"></script>
+  <script src="src/scenes/MiniGame1.js"></script>
+  <script src="src/scenes/MiniGame2.js"></script>
+  <script src="src/scenes/MiniGame3.js"></script>
+  <script src="src/scenes/MiniGame4.js"></script>
+  <script src="src/scenes/MiniGame5.js"></script>
+  <script src="src/scenes/FinalScene.js"></script>
+  <script src="src/main.js"></script>
+</body>
+</html>
